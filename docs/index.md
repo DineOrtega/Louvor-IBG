@@ -18,11 +18,7 @@ Cada cântico terá sua própria página com:
   * Slides
   * Links de referência (vídeo, áudio)
 
-<h2>
-  <a href="sobrenos/" style="text-decoration:none;color:inherit;">
-    👥 Sobre nós
-  </a>
-</h2>    
+<h2><a href="equipe.md">👥 Sobre nós </a></h2>   
 Saiba mais sobre o nosso grupo:
   * Quem somos
   * De onde somos
