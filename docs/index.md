@@ -4,6 +4,7 @@ Este espaço reúne nossos cânticos, agenda, escalas e informações importante
 Use o menu abaixo para navegar pelas seções principais.
 
 🎼 [Cânticos](canticos.md)
+
 Lista de cânticos organizados por categoria.  
 Clique em uma categoria para ver os cânticos correspondentes.
 - [Todos](lista-geral.md)
@@ -11,12 +12,6 @@ Clique em uma categoria para ver os cânticos correspondentes.
 - [Comunhão](comunhao.md)
 - [Júbilo](jubilo.md)
 - [Outros](outros.md)
-
-Cada cântico terá sua própria página com:
-  * Letra
-  * Cifra
-  * Slides
-  * Links de referência (vídeo, áudio)
 
 👥 [Sobre nós](sobre.md)
 
