@@ -3,7 +3,7 @@ Bem-vindo ao portal do Ministério de Louvor da IBG.
 Este espaço reúne nossos cânticos, agenda, escalas e informações importantes.
 Use o menu abaixo para navegar pelas seções principais.
 
-# 🎼 Cânticos
+🎼 [Cânticos](canticos.md)
 Lista de cânticos organizados por categoria.  
 Clique em uma categoria para ver os cânticos correspondentes.
 - [Todos](lista-geral.md)
@@ -18,21 +18,24 @@ Cada cântico terá sua própria página com:
   * Slides
   * Links de referência (vídeo, áudio)
 
-<h2><a href="equipe.md">👥 Sobre nós </a></h2>   
+👥 [Sobre nós](sobre.md)
+
 Saiba mais sobre o nosso grupo:
   * Quem somos
   * De onde somos
   * Componentes
   * Nossa missão
     
-### 📅 Escalas
+ 📅 [Escalas](escalas.md)
+ 
 Aqui você encontra:
   * Próximos eventos
   * Escala do grupo
   * Ensaios
   * Compromissos especiais
 
-### ✍🏼 Outros assuntos
+✍🏼 [Outros Assuntos](outrosa.md)
+
   * Recursos e Materiais 
   * Fotos e Vídeos
   * Contato
