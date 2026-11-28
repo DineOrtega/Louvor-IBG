@@ -17,8 +17,12 @@ Cada cântico terá sua própria página com:
   * Cifra
   * Slides
   * Links de referência (vídeo, áudio)
-    
-### 👥 Sobre nós
+
+<h2>
+  <a href="sobrenos/" style="text-decoration:none;color:inherit;">
+    👥 Sobre nós
+  </a>
+</h2>    
 Saiba mais sobre o nosso grupo:
   * Quem somos
   * De onde somos
