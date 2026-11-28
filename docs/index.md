@@ -1,4 +1,4 @@
-# 🎵 Louvor IBG
+# 🎵 Louvor IBG 
 Bem-vindo ao portal do Ministério de Louvor da IBG.
 Este espaço reúne nossos cânticos, agenda, escalas e informações importantes.
 Use o menu abaixo para navegar pelas seções principais.
