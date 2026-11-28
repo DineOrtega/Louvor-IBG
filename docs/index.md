@@ -32,7 +32,7 @@ Aqui você encontra:
   * Ensaios
   * Compromissos especiais
 
-### 🎹 Outros assuntos
+### ⛱️ Outros assuntos
   * Recursos e Materiais 
   * Fotos e Vídeos
   * Contato
