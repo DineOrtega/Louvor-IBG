@@ -12,6 +12,7 @@ Clique em uma categoria para ver os cânticos correspondentes.
 - [Comunhão](comunhao.md)
 - [Júbilo](jubilo.md)
 - [Outros](outros.md)
+  
 
 👥 [Sobre nós](sobre.md)
 
