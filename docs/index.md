@@ -2,6 +2,15 @@
 Bem-vindo ao portal do Ministério de Louvor da IBG.
 Este espaço reúne nossos cânticos, agenda, escalas e informações importantes.
 Use o menu abaixo para navegar pelas seções principais.
+  
+👥 [Sobre nós](sobre.md)
+
+Saiba mais sobre o nosso grupo:
+  * Quem somos
+  * De onde somos
+  * Componentes
+  * Nossa missão
+
 
 🎼 [Cânticos](canticos.md)
 
@@ -15,15 +24,6 @@ Clique em uma categoria para ver os cânticos correspondentes.
 - [Júbilo](canticos/jubilo.md)  
 - [Outros](canticos/outros.md)  
 
-
-  
-👥 [Sobre nós](sobre.md)
-
-Saiba mais sobre o nosso grupo:
-  * Quem somos
-  * De onde somos
-  * Componentes
-  * Nossa missão
     
  📅 [Escalas](escalas.md)
  
