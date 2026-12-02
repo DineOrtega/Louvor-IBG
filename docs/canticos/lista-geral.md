@@ -2,8 +2,8 @@
 
 ## A
 
-- [A Alegria Virá](a-alegria-vira.md)
-- [A Ele a Glória](a-ele-a-gloria.md)
+- [A Alegria Virá - Sarando a Terra Ferida](a-alegria-vira.md)
+- [A Ele a Glória - Diante do Trono](a-ele-a-gloria.md)
 - [A Graça do Reino - Asaph Borba](a-graca-do-reino.md)
 - [A minha vida é do Mestre - Lázaro](a-minha-vida-e-do-mestre.md)
 - [A Rocha - Fabiano Alves](a-rocha-fabiano.md)
@@ -21,7 +21,7 @@
 - [Aclame Ao Senhor - Diante do Trono](aclame-ao-senhor.md)
 - [Acordar todo dia - Renascer Praise](acordar-todo-dia.md)
 - [Agindo Deus - Fernandinho](agindo-deus-fernandinho.md)
-- [Agnus Dei - Comunidade Ev](agnus-dei-comunidade-ev.md)
+- [Agnus Dei - Comunidade Ev Zona Sul](agnus-dei-comunidade-ev.md)
 - [Água Cristalina - Carlos Magrão](agua-cristalina-carlos-magrao.md)
 - [Águas Cristalinas - Marquinhos Gomes](aguas-cristalinas-marquinhos-gomes.md)
 - [Águas Purificadoras - Diante do Trono](aguas-purificadoras.md)
