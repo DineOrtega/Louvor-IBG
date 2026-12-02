@@ -5,8 +5,8 @@
 - [A Alegria Virá - Sarando a Terra Ferida](a-alegria-vira.md)
 - [A Ele a Glória - Diante do Trono](a-ele-a-gloria.md)
 - [A Graça do Reino - Asaph Borba](a-graca-do-reino.md)
+- [A Promessa Nasceu - Aline Barros, Sarah Beatriz](apromessanasceu.md)
 - [A minha vida é do Mestre - Lázaro](a-minha-vida-e-do-mestre.md)
-- [A Rocha - Fabiano Alves](a-rocha-fabiano.md)
 - [A última Chance - Ministério Ipiranga](a-ultima-chance.md)
 - [A Verdade Libertará - Adhemar de Campos](a-verdade-libertara.md)
 - [A Vitória - Adhemar de Campos](a-vitoria.md)
@@ -89,6 +89,7 @@
 - [Deus do Impossível](deus-do-impossivel.md)
 - [Deus me Ama - Thalles Roberto](deus-me-ama.md)
 - [Deus somente Deus - Vencedores por Cristo](deus-somente-deus.md)
+- [Dez Mil Razões - Junior Neguebe](dezmilrazoes-juniorn.md)
 - [Digno - Renascer Praise](digno-renascer-praise.md)
 - [Digno de Glória - Asaph Borba](digno-de-gloria.md)
 - [Digno É o Senhor - Aline Barros](digno-e-o-senhor.md)
@@ -137,6 +138,8 @@
 - [Glória Para Sempre - Vencedores por Cristo](gloria-para-sempre.md)
 - [Gloriosamente - Hillsong](gloriosamente.md)
 - [Grande é o Senhor - Adhemar de Campos](grande-e-o-senhor.md)
+- [Gratidão - Rachel Novaes](gratidaorn.md)
+- [Gratidão - Fhop Music](gratidão-fhop.md)
 
 ## H
 
@@ -303,6 +306,7 @@
 - [Teus Sonhos - Fernandinho](teus-sonhos-fernandinho.md)
 - [Todas as coisas cooperam - Fernandinho](todas-as-coisas-cooperam-fernandinho.md)
 - [Todo Poder Pertence a Jesus - Daniel de Souza](todo-poder-pertence-a-jesus-daniel-de-souza.md)
+- [Todos os dias - O Canto das Igrejas](todososdias-ocdi.md)
 - [Toma o Teu Lugar - Daniel de Souza](toma-o-teu-lugar-daniel-de-souza.md)
 - [Transforme o Mundo Com a Alegria de Jesus - JMM](transforme-o-mundo-com-a-alegria-de-jesus-jmm.md)
 - [Tributo a Yehovah - Adhemar de Campos](tributo-a-yehovah-adhemar-de-campos.md)
