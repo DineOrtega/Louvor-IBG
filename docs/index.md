@@ -12,7 +12,7 @@ Clique em uma categoria para ver os cânticos correspondentes.
 - [Comunhão](comunhao.md)
 - [Júbilo](jubilo.md)
 - [Outros](outros.md)
-- 🆕 [Natal2026] (natal2026.md)
+- 🆕 [Natal2026](natal2026.md)
 
   
 
