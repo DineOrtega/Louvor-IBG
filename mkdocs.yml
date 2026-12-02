@@ -5,8 +5,8 @@ theme:
   language: pt-BR
 
   palette:
-    primary: indigo
-    accent: amber
+    primary: green
+    accent: dark green
 
   font:
     text: Montserrat
@@ -16,11 +16,11 @@ nav:
   - 🏠 Início: index.md
 
   - 🎼 Cânticos:
+      - 🆕 Natal 2026: canticos/natal2026.md
       - 🙌 Adoração: canticos/adoracao.md
       - 🤝 Comunhão: canticos/comunhao.md
       - 🎉 Júbilo: canticos/jubilo.md
       - 📖 Lista Geral: canticos/lista-geral.md
-      - 🆕 Natal 2026: canticos/natal2026.md
 
   - 📅 Escalas: escalas.md
   - 🎹 Repertório: repertorio.md
