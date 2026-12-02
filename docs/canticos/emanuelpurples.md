@@ -9,7 +9,7 @@
 - ...
   
 ## 📝 Letra
-### Emanuel
+## Emanuel
 
 Numa santa noite, em Belém, brilhou  
 No oriente a estrela anunciou  
