@@ -235,7 +235,7 @@
 - [Os que confiam - Marcos Góes](os-que-confiam.md)
 
   ## P
-
+  
 - [Paulo Cesar Baruk - Deus Está](paulo-cesar-baruk-deus-esta.md)
 - [Pela Fé - Adhemar de Campos](pela-fe-adhemar-de-campos.md)
 - [Pela manhã te Buscarei - Eduardo Cardozo](pela-manha-te-buscarei-eduardo-cardozo.md)
