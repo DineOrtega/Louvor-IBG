@@ -39,7 +39,6 @@
 - [Ao erguermos as mãos - Aline Barros](ao-erguermos-as-maos.md)
 - [Ao Sentir - Grupo Elo](ao-sentir.md)
 - [Ao único - Koinonya](ao-unico.md)
-- [Aquele que tem Sede - Adhemar de Campos](aquele-que-tem-sede.md)
 - [Arde Outra Vez - Thalles](arde-outra-vez.md)
 - [Arraial do Povo de Deus - Daniel Souza](arraial-do-povo-de-deus.md)
 - [Até que ele venha - Alexandre Magnani](ate-que-ele-venha.md)
@@ -127,9 +126,10 @@
 - [Faça a Terra Se Alegrar - Missões Mundiais](faca-a-terra-se-alegrar.md)
 - [Faremos Menção - Daniel de Souza](faremos-mencao.md)
 - [Fica Bem - Comunhão e Adoração](fica-bem.md)
+- [Fonte de Água Viva - Adhemar de Campos](fontedeaguaviva.md)
 - [For All You've Done](for-all-youve-done.md)
 
-  ## G
+## G
 
 - [Gálatas 4 - Paulo Rogério](galatas-4-paulo-rogerio.md)
 - [Galileu - Fernandinho](galileu-fernandinho.md)
