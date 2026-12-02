@@ -1,4 +1,4 @@
-## 📅 Dezembro 2026
+## Dezembro 2026
 
 | Data | Equipe |
 |------|---------|
@@ -11,7 +11,7 @@
 
 
   
-## 📅 Novembro 2026
+## Novembro 2026
 
 | Data | Equipe |
 |------|---------|
@@ -23,7 +23,7 @@
 
 
   
-## 📅 Setembro 2026 
+## Setembro 2026 
 
 | Data | Equipe |
 |------|---------|
