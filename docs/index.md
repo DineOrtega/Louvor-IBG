@@ -7,15 +7,16 @@ Use o menu abaixo para navegar pelas seções principais.
 
 Lista de cânticos organizados por categoria.  
 Clique em uma categoria para ver os cânticos correspondentes.
-- [Todos](lista-geral.md)
-- [Adoração](adoracao.md)
-- [Comunhão](comunhao.md)
-- [Júbilo](jubilo.md)
-- [Outros](outros.md)
-- 🆕 [Natal2026](natal2026.md)
+
+- 🆕 [Natal2026](natal2026.md)    
+- [Todos](canticos/lista-geral.md)  
+- [Adoração](canticos/adoracao.md)  
+- [Comunhão](canticos/comunhao.md)  
+- [Júbilo](canticos/jubilo.md)  
+- [Outros](canticos/outros.md)  
+
 
   
-
 👥 [Sobre nós](sobre.md)
 
 Saiba mais sobre o nosso grupo:
