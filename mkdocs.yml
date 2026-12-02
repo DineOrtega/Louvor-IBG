@@ -14,7 +14,8 @@ theme:
 
 nav:
   - 🏠 Início: index.md
-
+  - 👥 Sobre Nós: sobre.md
+  
   - 🎼 Cânticos:
       - 🆕 Natal 2026: canticos/natal2026.md
       - 🙌 Adoração: canticos/adoracao.md
@@ -23,8 +24,6 @@ nav:
       - 📖 Lista Geral: canticos/lista-geral.md
 
   - 📅 Escalas: escalas.md
-  - 🎹 Repertório: repertorio.md
-  - 👥 Sobre Nós: sobre.md
   - 📥 Downloads: downloads.md
 
 extra_css:
