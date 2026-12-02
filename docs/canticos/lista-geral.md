@@ -216,6 +216,7 @@
 - [Nossa Justiça - Soraya Moraes](nossa-justica-soraya-moraes.md)
 - [Nosso Deus É Soberano](nosso-deus-e-soberano-com.md)
 - [Nova Vida - Daniel Souza](nova-vida-daniel-souza.md)
+- [Novo dia - Gateway Worship](novodia-gateway.md)
 - [Numa só Voz - Milad](numa-so-voz-milad.md)
 
 ## O
