@@ -1,4 +1,4 @@
-## 📅 Setembro 2026
+## 📅 Setembro 2026 
 
 | Data | Equipe |
 |------|---------|
