@@ -7,70 +7,71 @@
 ## 📝 Letra
 ### A promessa nasceu
 
-Deus amou o mundo com grande amor
-Que deu o seu filho
-Seu único filho
-E quem crê e a ele receber
-Será aceito como filho
-Adotado como filho
-
-Venham ver o que aconteceu
-Como Deus concedeu seu favor
-A promessa nasceu
-A promessa nasceu
-
-Não tenha medo
-O sol da justiça raiou
-Trazendo alegria sobre ti
-Trazendo alegria sobre ti
-A salvação chegou
-E este é o sinal
-Se tornou homem por ti
-Para provar seu amor
-
-E quem crê e a ele receber
-Será aceito como filho
-Adotado como filho
-
-Venham ver o que aconteceu
-Como Deus concedeu seu favor
-A promessa nasceu (a promessa nasceu)
-A promessa nasceu
-
-Não tenha medo
-O sol da justiça raiou
-Trazendo alegria sobre ti
-Trazendo alegria sobre ti
-A salvação chegou
-E este é o sinal
-Se tornou homem por ti
-Para provar seu amor (oh-oh)
-Para provar seu amor (oh-oh)
-
-Oh-oh
-
-Não tenha medo
-O sol da justiça raiou
-Trazendo alegria sobre ti
-Trazendo alegria sobre ti
-A salvação chegou
-E este é o sinal (este é o sinal)
-Se tornou homem por ti (se tornou homem por ti)
-Para provar seu amor
-Não tenha medo
-O sol da justiça raiou
-Trazendo alegria sobre ti
-Trazendo alegria sobre ti
-A salvação chegou
-E este é o sinal 
-Se tornou homem por ti
-Para provar seu amor
-Seu infinito amor
-
+Deus amou o mundo com grande amor  
+Que deu o seu filho  
+Seu único filho  
+E quem crê e a ele receber  
+Será aceito como filho  
+Adotado como filho  
+  
+Venham ver o que aconteceu  
+Como Deus concedeu seu favor  
+A promessa nasceu  
+A promessa nasceu  
+  
+Não tenha medo  
+O sol da justiça raiou   
+Trazendo alegria sobre ti  
+Trazendo alegria sobre ti  
+A salvação chegou  
+E este é o sinal  
+Se tornou homem por ti  
+Para provar seu amor  
+  
+E quem crê e a ele receber  
+Será aceito como filho  
+Adotado como filho  
+  
+Venham ver o que aconteceu  
+Como Deus concedeu seu favor  
+A promessa nasceu (a promessa nasceu)  
+A promessa nasceu  
+  
+Não tenha medo  
+O sol da justiça raiou  
+Trazendo alegria sobre ti  
+Trazendo alegria sobre ti  
+A salvação chegou  
+E este é o sinal  
+Se tornou homem por ti  
+Para provar seu amor (oh-oh)  
+Para provar seu amor (oh-oh)   
+  
+Oh-oh  
+  
+Não tenha medo  
+O sol da justiça raiou  
+Trazendo alegria sobre ti  
+Trazendo alegria sobre ti  
+A salvação chegou  
+E este é o sinal   
+Se tornou homem por ti   
+Para provar seu amor  
+Não tenha medo  
+O sol da justiça raiou  
+Trazendo alegria sobre ti  
+  
+Trazendo alegria sobre ti  
+A salvação chegou  
+E este é o sinal   
+Se tornou homem por ti  
+Para provar seu amor  
+Seu infinito amor  
+  
 ## 🎸 Cifra
-
+  
 - ...
-
+  
 ## 🎤 Vozes
 
 - ...
