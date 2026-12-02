@@ -2,7 +2,7 @@
 
 ## 🎬 Vídeo
 
-[- ...](https://www.youtube.com/watch?v=MqTAbY0aysU)
+[A promessa Nasceu - Aline Barros, Sarah Beatriz ](https://www.youtube.com/watch?v=MqTAbY0aysU)
 
 ## 📝 Letra
 ### A promessa nasceu
