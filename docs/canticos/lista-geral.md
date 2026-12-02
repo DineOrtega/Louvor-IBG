@@ -113,6 +113,7 @@
 - [Em Ti Jesus - Bruna Olly](em-ti-jesus-bruna-olly.md)
 - [Em todo tempo - Versão Baruk](em-todo-tempo-versao-baruk.md)
 - [Em todo tempo - Versão João Alexandre](em-todo-tempo-versao-joao-alexandre.md)
+- [Emanuel - Purples](emanuelpurples.md)
 - [Enquanto Oramos - Vencedores por Cristo](enquantooramos-vpc.md)
 - [Essa Paz Que Eu Sinto](essa-paz-que-eu-sinto.md)
 - [Este é o Dia - Igreja Bíblica da Paz](este-e-o-dia.md)
@@ -134,7 +135,6 @@
 - [Faz Chover - Fernandinho](fazchover-fernandinho.md)
 - [Fica Bem - Comunhão e Adoração](fica-bem.md)
 - [Fonte de Água Viva - Adhemar de Campos](fontedeaguaviva.md)
-- [For All You've Done](for-all-youve-done.md)
 
 ## G
 
@@ -160,6 +160,7 @@
 - [Igual a Ti Jesus - Igreja Batista Nova Jerusalém](igual-a-ti-jesus.md)
 - [Incomparável - Comunidade Zona Sul](incomparavel.md)
 - [Infinitamente Mais - Asaph Borba](infinitamente-mais.md)
+- [Isaías 9 -Purples](isaias9purples.md)
 
 ## J
 
@@ -224,7 +225,7 @@
 - [O Amor Sem Deus É Passageiro - Prisma Brasil](o-amor-sem-deus-e-passageiro.md)
 - [O Espírito de Deus - Min. Koynoinia](o-espirito-de-deus-min-koynoinia.md)
 - [O Hino - Fernandinho](o-hino-fernandinho.md)
-- [O Milagre do Natal - CIFRA](o-milagre-do-natal-cifra.md)
+- [O Milagre do Natal](o-milagre-do-natal.md)
 - [O Nome de Jesus - Adhemar de Campos](o-nome-de-jesus.md)
 - [O Povo de Deus - Daniel Souza](o-povo-de-deus-daniel-souza.md)
 - [O Senhor Fez-nos um - O Pai Iluminou - Daniel Souza](o-senhor-fez-nos-um.md)
@@ -272,6 +273,7 @@
 - [Rei da Glória - IB Nova Jerusalém](rei-da-gloria-ibnj.md)
 - [Rei das Nações - Vencedores por Cristo](rei-das-nacoes.md)
 - [Rei de Majestade](rei-de-majestade.md)
+- [Rei dos Reis - Hillsong Brasil](reidosreishill.md)
 - [Reina - Paulo Cesar Baruk](reina-baruk.md)
 - [Plano Perfeito - Renascer Praise](renascer-praise-plano-perfeito-provisorio.md)
 - [Rendemos Glória - Renascer Praise](rendemos-gloria-renascer-praise.md)
@@ -285,6 +287,7 @@
 - [Salve Cristo - Adhemar de Campos](salve-cristo-adhemar-de-campos.md)
 - [Santo - Vineyard](santo-vineyard.md)
 - [Santo Santo Santo - Renascer Praise](santo-santo-santo-renascer-praise.md)
+- [Santo pra Sempre - Gabriel Guedes](santoprasempre-gabriel.md)
 - [Satisfaz - Adhemar de Campos](satisfaz-adhemar-de-campos.md)
 - [Se não for pra te adorar - Fernandinho](se-nao-for-pra-te-adorar-fernandinho.md)
 - [Se eu me humilhar - Discopraise](seeumehumilhar.md)
