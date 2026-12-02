@@ -28,6 +28,7 @@
 - [Ainda Bem Eu Vou Morar No Céu - Lázaro](ainda-bem-eu-vou-morar-no-ceu.md)
 - [Ainda que a Figueira - Fernandinho](ainda-que-a-figueira.md)
 - [Alegrei-me - IB Nova Jerusalém](alegrei-me.md)
+- [Aleluia, Salvação e Glória - Milad](aleluiasalvacaoegloria.md)
 - [Alfa E Ômega - Asaph Borba](alfa-e-omega-asaph-borba.md)
 - [Alfa e Ômega - Marine Friessen](alfa-e-omega-marine.md)
 - [Aliança - Koinoinia](alianca-koinoinia.md)
@@ -37,6 +38,7 @@
 - [Amigo de Deus - Adhemar de Campos](amigo-de-deus.md)
 - [Amigo Verdadeiro - Asaph Borba](amigo-verdadeiro.md)
 - [Ao erguermos as mãos - Aline Barros](ao-erguermos-as-maos.md)
+- [Ao que é Digno - Comunhão e Adoração 4](aoque-e-digno.md)
 - [Ao Sentir - Grupo Elo](ao-sentir.md)
 - [Ao único - Koinonya](ao-unico.md)
 - [Arde Outra Vez - Thalles](arde-outra-vez.md)
@@ -80,7 +82,7 @@
 
 ## D
 
-- [De Todas As Tribos](de-todas-as-tribos.md)
+- [Depois da Cruz - Aline Barros](depoisdacruz-aline.md)
 - [Descansarei - Comunidade Maringá](descansarei.md)
 - [Desde os confins da Terra - Bíblica da Paz](desde-os-confins-da-terra.md)
 - [Deus da minha vida - Thalles](deus-da-minha-vida.md)
@@ -110,10 +112,12 @@
 - [Em Ti Jesus - Bruna Olly](em-ti-jesus-bruna-olly.md)
 - [Em todo tempo - Versão Baruk](em-todo-tempo-versao-baruk.md)
 - [Em todo tempo - Versão João Alexandre](em-todo-tempo-versao-joao-alexandre.md)
+- [Enquanto Oramos - Vencedores por Cristo](enquantooramos-vpc.md)
 - [Essa Paz Que Eu Sinto](essa-paz-que-eu-sinto.md)
 - [Este é o Dia - Igreja Bíblica da Paz](este-e-o-dia.md)
 - [Estrela da Manhã - Banda Rara](estrela-da-manha-banda-rara.md)
 - [Eterna Aliança - Daniel Souza](eterna-alianca-daniel-souza.md)
+- [Eterno Deus - Vineyard](eternodeusvineyard.md)
 - [Eu Celebrarei Cantando - Jesus te Entronizamos](eu-celebrarei-cantando-jesus-te-entronizamos.md)
 - [Eu e Minha Casa - André Valadão](eu-e-minha-casa-andre-valadao.md)
 - [Eu Me Rendo - Renascer Praise](eu-me-rendo-renascer-praise.md)
@@ -126,6 +130,7 @@
 
 - [Faça a Terra Se Alegrar - Missões Mundiais](faca-a-terra-se-alegrar.md)
 - [Faremos Menção - Daniel de Souza](faremos-mencao.md)
+- [Faz Chover - Fernandinho](fazchover-fernandinho.md)
 - [Fica Bem - Comunhão e Adoração](fica-bem.md)
 - [Fonte de Água Viva - Adhemar de Campos](fontedeaguaviva.md)
 - [For All You've Done](for-all-youve-done.md)
@@ -143,6 +148,7 @@
 
 ## H
 
+- [Há momentos - Kadoshi](hamomentos-kadoshi.md)
 - [Homem de Guerra - Adhemar de Campos](homem-de-guerra.md)
 - [Hosana - Mariana Valadão](hosana.md)
 
@@ -198,13 +204,14 @@
 - [Minha Família de Pé - Geraldo Guimarães](minha-familia-de-pe-geraldo-guimaraes.md)
 - [Minha Família No Altar de Deus](minha-familia-no-altar-de-deus.md)
 - [Movidos pela Graça](movidos-pela-graca-cifras-2e3.md)
+- [Muitos virão de louvar - Alexandre Magnani](muitosviraotelouvar-magnani.md)
 
 ## N
 
 - [Não há Deus Maior - Comunidade de Nilópolis](nao-ha-deus-maior.md)
 - [Não Temas - Diante do Trono](nao-temas-diante-do-trono.md)
 - [Não tenhas sobre ti - Milad](nao-tenhas-sobre-ti-milad.md)
-- [Nas estrelas - João Alexandre](nas-estrelas-joao-alexandre.md)
+- [Nas estrelas - Vencedores por Cristo](nas-estrelas-vpc.md)
 - [Nossa Justiça - Soraya Moraes](nossa-justica-soraya-moraes.md)
 - [Nosso Deus É Soberano](nosso-deus-e-soberano-com.md)
 - [Nova Vida - Daniel Souza](nova-vida-daniel-souza.md)
@@ -263,6 +270,7 @@
 - [Rei da Glória - IB Nova Jerusalém](rei-da-gloria-ibnj.md)
 - [Rei das Nações - Vencedores por Cristo](rei-das-nacoes.md)
 - [Rei de Majestade](rei-de-majestade.md)
+- [Reina - Paulo Cesar Baruk](reina-baruk.md)
 - [Plano Perfeito - Renascer Praise](renascer-praise-plano-perfeito-provisorio.md)
 - [Rendemos Glória - Renascer Praise](rendemos-gloria-renascer-praise.md)
 - [Rendido Estou - Aline Barros](rendido-estou-aline-barros.md)
@@ -277,6 +285,7 @@
 - [Santo Santo Santo - Renascer Praise](santo-santo-santo-renascer-praise.md)
 - [Satisfaz - Adhemar de Campos](satisfaz-adhemar-de-campos.md)
 - [Se não for pra te adorar - Fernandinho](se-nao-for-pra-te-adorar-fernandinho.md)
+- [Se eu me humilhar - Discopraise](seeumehumilhar.md)
 - [Seja engrandecido - Guilherme Kerr](seja-engrandecido-guilherme-kerr.md)
 - [Semente da Promessa - Renascer Praise](semente-da-promessa-renascer-praise.md)
 - [Senhor Formoso És](senhor-formoso-es.md)
@@ -335,8 +344,10 @@
 - [Vejo o Senhor - Unção](vejo-o-senhor.md)
 - [Vem Derrama a Paz - Carlos Sider](vem-derrama-a-paz.md)
 - [Vem louvar para Acústico](vem-louvar-para-acustico.md)
+- [Vem Esta é a hora - Vineyard](vem-estaeahora.md)
 - [Venceste a Morte - Rafael Bonfim](venceste-a-morte-rafael-bonfim.md)
 - [Vim Para Adorar-Te - Quatro por Um](vim-para-adorar-te-quatro-por-um.md)
+- [Vitorioso és - Gabriel Guedes](vitorioso-és-gabrielg.md)
 - [Viva o Poder de Transformar - JMM](viva-o-poder-de-transformar-jmm.md)
 - [Viver Em Comunhão - Baruk](viver-em-comunhao-baruk.md)
 - [Viver em União - Daniel Souza](viver-em-uniao.md)
