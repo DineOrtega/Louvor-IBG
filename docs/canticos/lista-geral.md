@@ -52,6 +52,7 @@
 - [Bem mais que tudo - Aline Barros](bem-mais-que-tudo.md)
 - [Bendito seja Deus - Adhemar de Campos](bendito-seja-deus.md)
 - [Bom Estarmos Aqui - Renascer Praise](bom-estarmos-aqui.md)
+- [Bondade de Deus - Isaías Saad](bondadededeus-isaiassaad.md)
 - [Brilha Jesus - Cantata Brilha Tua Luz](brilha-jesus.md)
 - [Buscai Primeiro - Vencedores Por Cristo](buscai-primeiro.md)
 
