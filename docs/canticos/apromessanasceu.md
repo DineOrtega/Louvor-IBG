@@ -4,6 +4,10 @@
 
 [A promessa Nasceu - Aline Barros, Sarah Beatriz ](https://www.youtube.com/watch?v=MqTAbY0aysU)
 
+## 🎸 Cifra
+  
+- ...
+  
 ## 📝 Letra
 ### A promessa nasceu
 
@@ -44,8 +48,7 @@ Trazendo alegria sobre ti
 A salvação chegou  
 E este é o sinal  
 Se tornou homem por ti  
-Para provar seu amor (oh-oh)  
-Para provar seu amor (oh-oh)   
+Para provar seu amor  
   
 Oh-oh  
   
@@ -56,21 +59,17 @@ Trazendo alegria sobre ti
 A salvação chegou  
 E este é o sinal   
 Se tornou homem por ti   
-Para provar seu amor  
+Para provar seu amor 
+
 Não tenha medo  
 O sol da justiça raiou  
 Trazendo alegria sobre ti  
-  
 Trazendo alegria sobre ti  
 A salvação chegou  
 E este é o sinal   
 Se tornou homem por ti  
 Para provar seu amor  
 Seu infinito amor  
-  
-## 🎸 Cifra
-  
-- ...
   
 ## 🎤 Vozes
 
