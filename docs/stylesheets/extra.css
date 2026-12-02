@@ -5,16 +5,3 @@
 .md-tabs {
     background-color: #C9A227;
 }
-
-.md-typeset h1 {
-    color: #1E3A5F;
-    font-weight: 700;
-}
-
-.md-typeset h2 {
-    color: #C9A227;
-}
-
-.md-content {
-    max-width: 1000px;
-}
