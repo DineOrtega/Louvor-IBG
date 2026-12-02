@@ -1,0 +1,31 @@
+site_name: Louvor IBG
+
+theme:
+  name: material
+  language: pt-BR
+
+  palette:
+    primary: indigo
+    accent: amber
+
+  font:
+    text: Montserrat
+    code: Roboto Mono
+
+nav:
+  - 🏠 Início: index.md
+
+  - 🎼 Cânticos:
+      - 🙌 Adoração: canticos/adoracao.md
+      - 🤝 Comunhão: canticos/comunhao.md
+      - 🎉 Júbilo: canticos/jubilo.md
+      - 📖 Lista Geral: canticos/lista-geral.md
+      - 🆕 Natal 2026: canticos/natal2026.md
+
+  - 📅 Escalas: escalas.md
+  - 🎹 Repertório: repertorio.md
+  - 👥 Sobre Nós: sobre.md
+  - 📥 Downloads: downloads.md
+
+extra_css:
+  - stylesheets/extra.css
