@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[Purples - Emanuel (cifra)](https://drive.google.com/file/d/1ErldpS450XK3misk56UmxxKKmWZ0_54Y/view?usp=drive_link)
   
 ## 📝 Letra
 ## Emanuel
