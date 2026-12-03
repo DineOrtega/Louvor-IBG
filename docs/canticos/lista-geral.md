@@ -146,6 +146,7 @@
 - [Grande é o Senhor - Adhemar de Campos](grande-e-o-senhor.md)
 - [Gratidão - Rachel Novaes](gratidaorn.md)
 - [Gratidão - Fhop Music](gratidão-fhop.md)
+- [Graças te damos - Renascer Praise](gracastedamos-renascer.md)
 
 ## H
 
