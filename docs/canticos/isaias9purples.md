@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-https://drive.google.com/file/d/1TR2RkNST1jtySYtsfKdI8fcqaHoOfvn6/view?usp=drive_link  
+[ Purples - Isaías 9 (cifra)](https://drive.google.com/file/d/1TR2RkNST1jtySYtsfKdI8fcqaHoOfvn6/view?usp=drive_link)  
   
 ## 📝 Letra
 ### Isaías 9
