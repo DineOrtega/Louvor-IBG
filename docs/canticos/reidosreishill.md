@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[ Rei dos Reis - Hillsong Brasil (cifra)](https://drive.google.com/file/d/1IqtaPbhs3JJwHvAwgR0NYqGr8ePzgJ-m/view?usp=drive_link)
   
 ## 📝 Letra
 ### Rei dos Reis
