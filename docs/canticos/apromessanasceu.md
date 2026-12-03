@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[A promessa Nasceu -Aline Barros & Sarah Beatriz (cifra)](https://drive.google.com/file/d/1bXceF8lCFB3hRzYAnmscxw3qgFo4Y2eG/view?usp=drive_link)
   
 ## 📝 Letra
 ### A promessa nasceu
