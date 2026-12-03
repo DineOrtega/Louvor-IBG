@@ -193,13 +193,15 @@
 - [Maravilhoso - IB Nova Jerusalém](maravilhoso.md)
 - [Marca da Promessa](marca-da-promessa.md)
 - [Me Derramar - Vineyard](me-derramar-vineyard.md)
-- [Meu Coração - Vencedores por Cristo + Maranata](meu-coracao-vpc.md)
+- [Meu Coração - Vencedores por Cristo](meu-coracao-vpc.md)
+- [Mente e Coração - Vencedores por Cristo](menteecoracao-vpc.md)
 - [Meu Desejo - André Valadão](meu-desejo-andre-valadao.md)
 - [Meu Louvor virá de Ti - Adhemar de Campos](meu-louvor-vira-de-ti.md)
 - [Meu Prazer em Espírito e Verdade - Min. Koynoinia](meu-prazer.md)
 - [Meu Respirar - Vineyard](meu-respirar-vineyard.md)
 - [Meu Senhor Jesus Cristo - Paulo Cesar Baruk](meu-senhor-jesus-cristo.md)
 - [Mil Cairão - Fernandinho](mil-cairao-fernandinho-umtomabaixo.md)
+- [Mil Motivos - Rachel Novaes(milmotivos-rn.md)]
 - [Milagre - André Valadão](milagre-andre-valadao.md)
 - [Minha Alma Engrandece](minha-alma-engrandece.md)
 - [Minha Casa e eu - Comunhão e Adoração](minha-casa-e-eu-comunhao-e-adoracao.md)
@@ -223,6 +225,7 @@
 ## O
 
 - [Oceanos - Ana Nóbrega](oceanos-ananobrega.md)
+- [O amor de Deus (Logo eu ) - Rachel Novaes](oamordedeus-rn.md)
 - [O Amor Sem Deus É Passageiro - Prisma Brasil](o-amor-sem-deus-e-passageiro.md)
 - [O Espírito de Deus - Min. Koynoinia](o-espirito-de-deus-min-koynoinia.md)
 - [O Hino - Fernandinho](o-hino-fernandinho.md)
