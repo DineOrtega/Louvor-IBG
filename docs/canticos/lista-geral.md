@@ -348,6 +348,7 @@
 - [Um Dia Em Tua Casa - Fernandinho](um-dia-em-tua-casa.md)
 - [Um só Deus - Povo Escolhido - Daniel Souza](um-so-deus-povo-escolhido-daniel-souza.md)
 - [Uma Coisa Peço Ao Senhor - Fernandinho](uma-coisa-peco-ao-senhor-fernandinho.md)
+- [Um verdadeiro adorador - Ministério Unção Ágape](umverdadeiroadorador-uncaoagape.md)
 
 ## V
 
