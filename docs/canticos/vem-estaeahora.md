@@ -11,39 +11,40 @@
 ## 📝 Letra
 ### Vem Esta é a hora  
 
-Vem esta é a hora da adoração
-Vem dar a Ele teu coração
-Vem assim como estas para adorar
-Vem assim como estas diante do Pai
-vem.
-
-Toda a língua confessará ao Senhor
-Todo joelho se dobrará
-Mas aquele que a Ti escolher
-O tesouro maior terá
-
-Vem esta é a hora da adoração
-Vem dar a Ele teu coração
-Vem assim como estas para adorar
-Vem assim como estas diante do Pai
-vem.
-
-Toda a língua confessará ao Senhor
-Todo joelho se dobrará
-Mas aquele que a Ti escolher
-O tesouro maior terá
-
-Toda a língua confessará ao Senhor
-Todo joelho se dobrará
-Mas aquele que a Ti escolher
-O tesouro maior terá
-
-Vem esta é a hora da adoração
-Vem dar a Ele teu coração
-Vem assim como estas para adorar
-Vem assim como estas diante do Pai
-vem vem vem.
+Vem esta é a hora da adoração  
+Vem dar a Ele teu coração  
+Vem assim como estas para adorar  
+Vem assim como estas diante do Pai  
+vem.  
   
+Toda a língua confessará ao Senhor  
+Todo joelho se dobrará  
+Mas aquele que a Ti escolher  
+O tesouro maior terá  
+  
+Vem esta é a hora da adoração  
+Vem dar a Ele teu coração  
+Vem assim como estas para adorar  
+Vem assim como estas diante do Pai  
+vem.  
+  
+Toda a língua confessará ao Senhor  
+Todo joelho se dobrará  
+Mas aquele que a Ti escolher  
+O tesouro maior terá  
+  
+Toda a língua confessará ao Senhor  
+Todo joelho se dobrará  
+Mas aquele que a Ti escolher  
+O tesouro maior terá  
+  
+Vem esta é a hora da adoração  
+Vem dar a Ele teu coração  
+Vem assim como estas para adorar  
+Vem assim como estas diante do Pai  
+vem vem vem.   
+    
 ## 🎤 Vozes  
-
+   
 - ...  
+  
