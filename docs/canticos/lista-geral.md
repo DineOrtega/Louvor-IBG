@@ -159,7 +159,7 @@
 
 - [Igreja - Renascer Praise](igreja.md)
 - [Igreja Gloriosa - Daniel Souza](igreja-gloriosa.md)
-- [Igual a Ti Jesus - Igreja Batista Nova Jerusalém](igual-a-ti-jesus.md)
+- [Igual a Ti Jesus - Igreja Batista Nova Jerusalém](igual-a-ti-jesus.md) 
 - [Incomparável - Comunidade Zona Sul](incomparavel.md)
 - [Infinitamente Mais - Asaph Borba](infinitamente-mais.md)
 - [Isaías 9 -Purples](isaias9purples.md)
