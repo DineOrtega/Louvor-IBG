@@ -247,6 +247,7 @@
 - [Pela Fé - Adhemar de Campos](pela-fe-adhemar-de-campos.md)
 - [Pela manhã te Buscarei - Eduardo Cardozo](pela-manha-te-buscarei-eduardo-cardozo.md)
 - [Pelo que Fez - For All You've Done - Hillsong](pelo-que-fez-for-all-youve-done-hillsong.md)
+- [Perdão e Graça - Vineyard](perdaoegraca-vineyard.md)
 - [Plano Melhor - Renascer Praise](plano-melhor-renascer-praise.md)
 - [Poder Pra Salvar - Aline Barros](poder-pra-salvar-aline-barros.md)
 - [Poderoso - Renascer Praise](poderoso-renascer-praise.md)
