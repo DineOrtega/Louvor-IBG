@@ -116,6 +116,7 @@
 - [Emanuel - Purples](emanuelpurples.md)
 - [Enquanto Oramos - Vencedores por Cristo](enquantooramos-vpc.md)
 - [Essa Paz Que Eu Sinto](essa-paz-que-eu-sinto.md)
+- [Estamos de Pé - Renascer Praise](estamosdepe-renascer.md)
 - [Este é o Dia - Igreja Bíblica da Paz](este-e-o-dia.md)
 - [Estrela da Manhã - Banda Rara](estrela-da-manha-banda-rara.md)
 - [Eterna Aliança - Daniel Souza](eterna-alianca-daniel-souza.md)
