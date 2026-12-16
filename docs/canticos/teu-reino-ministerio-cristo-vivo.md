@@ -5,7 +5,7 @@
 [ Ministério Cristo Vivo - Teu Reino ](https://www.youtube.com/watch?v=lMhEFpHzRsY)
 
 ## 🎸 Cifra
-- ...
+[ Ministério Cristo Vivo - Teu Reino (cifra) ](https://drive.google.com/file/d/1UZOOYMVbJJwTP8nwK4VwiOyQDHbXevY9/view?usp=drive_link)
   
 ## 📝 Letra
 ### Teu Reino  
