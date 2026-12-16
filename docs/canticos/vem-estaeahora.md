@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[ Vineyard - Vem Esta é a hora (cifra)](https://drive.google.com/file/d/1zgyHGymm4lHqhXzFu1zh5xyin_8urtTW/view?usp=drive_link)
   
 ## 📝 Letra
 ### Vem Esta é a hora  
