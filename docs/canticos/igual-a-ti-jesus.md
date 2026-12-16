@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[ IB Nova Jerusalém - Igual a Ti, Jesus (cifra) ](https://drive.google.com/file/d/1RjbzQB7Cy7q2zspU_C_EcLU0t6XoCnTO/view?usp=drive_link)
   
 ## 📝 Letra
 ### Igual a Ti, Jesus  
