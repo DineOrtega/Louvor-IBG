@@ -22,7 +22,7 @@
 - [Acordar todo dia - Renascer Praise](acordar-todo-dia.md)
 - [Agindo Deus - Fernandinho](agindo-deus-fernandinho.md)
 - [Agnus Dei - Comunidade Ev Zona Sul](agnus-dei-comunidade-ev.md)
-- [Água Cristalina - Carlos Magrão](agua-cristalina-carlos-magrao.md)
+- [Água Cristalina - Vencedores por Cristo](aguacristalina-vpc.md)
 - [Águas Cristalinas - Marquinhos Gomes](aguas-cristalinas-marquinhos-gomes.md)
 - [Águas Purificadoras - Diante do Trono](aguas-purificadoras.md)
 - [Ainda Bem Eu Vou Morar No Céu - Lázaro](ainda-bem-eu-vou-morar-no-ceu.md)
