@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[ Kadoshi - Há Momentos (cifra) ](https://drive.google.com/file/d/1TyrceGa6tNsD7X7W_kiCg-G_S0BdZjXl/view?usp=drive_link)
   
 ## 📝 Letra
 ### Há Momentos
