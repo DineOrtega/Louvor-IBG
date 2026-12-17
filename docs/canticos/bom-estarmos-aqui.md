@@ -6,7 +6,7 @@
 
 ## 🎸 Cifra
   
-- ...
+[ Bom estarmos aqui (cifra) ](https://drive.google.com/file/d/1EwgI9kuAIp-uUu_lDVkzilukjXJq2y7g/view?usp=drive_link)
   
 ## 📝 Letra
 ### Bom estarmos aqui
