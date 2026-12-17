@@ -204,7 +204,7 @@
 - [Meu Respirar - Vineyard](meu-respirar-vineyard.md)
 - [Meu Senhor Jesus Cristo - Paulo Cesar Baruk](meu-senhor-jesus-cristo.md)
 - [Mil Cairão - Fernandinho](mil-cairao-fernandinho-umtomabaixo.md)
-- [Mil Motivos - Rachel Novaes(milmotivos-rn.md)]
+- [Mil Motivos - Rachel Novaes ](milmotivos-rn.md)
 - [Milagre - André Valadão](milagre-andre-valadao.md)
 - [Minha Alma Engrandece](minha-alma-engrandece.md)
 - [Minha Casa e eu - Comunhão e Adoração](minha-casa-e-eu-comunhao-e-adoracao.md)
