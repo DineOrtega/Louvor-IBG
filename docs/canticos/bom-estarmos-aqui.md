@@ -35,16 +35,13 @@ E que esta união nunca falte para nós
 Deus, venha nos abençoar  
 E que esta união nunca falte para nós  
 
-Deus, venha nos abençoar
-E que esta união nunca falte para nós
-Deus, venha nos abençoar
-E que esta união nunca falte para nós
-
 Deus, venha nos abençoar  
-E que esta união nunca falte para nós  
-Deus, venha nos abençoar  
-E que esta união nunca falte para nós  
+E que esta união nunca falte para nós    
+Deus, venha nos abençoar    
+E que esta união nunca falte para nós    
 
-           
-## 🎤 Vozes  
+             
+## 🎤 Vozes    
+
+    
  
